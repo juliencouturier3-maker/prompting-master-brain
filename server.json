@@ -3,7 +3,7 @@
   "name": "local.brainstein/prompting-master-brain",
   "title": "Prompting Master Brain",
   "description": "Read-only stateless MCP 2.0 (2026-07-28) server for Prompting Master Brain with embedded skills and note, claim, and source resources.",
-  "version": "1.0.0",
+  "version": "0.2.0",
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
       "protocolVersion": "2026-07-28",
