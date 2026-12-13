@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Prompting Master Brain template and skill layer",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "plugins": [
     {
       "name": "prompting-master-brain",
       "source": "./",
       "description": "Source-cited prompt engineering brain for Claude, Gemini, and OpenAI Codex: cross-model comparison matrix, prompt playbooks, migration checklists, debugging fixes, and eval rubrics as an Obsidian vault plus agent skills.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Daniel Agrici"
       },

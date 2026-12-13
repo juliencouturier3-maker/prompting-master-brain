@@ -30,7 +30,7 @@
 - [ ] `python3 -m compileall scripts prompting_master_brain tests`
 - [ ] `python3 tests/test_pipeline.py`
 - [ ] `python3 scripts/build_demo_vault.py`
-- [ ] `python3 scripts/package_release.py --version 0.1.0`
+- [ ] `python3 scripts/package_release.py --version 0.2.0`
 - [ ] No secrets, private client data, or local absolute paths in artifacts.
 - [ ] Market-ready release is blocked unless audit score is at least 90 with no critical failures.
 - [ ] `references/adapter-manifest.json` names real schemas, importer paths,
