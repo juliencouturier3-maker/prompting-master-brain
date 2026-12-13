@@ -59,14 +59,14 @@ Click any guide in the table above. Everything is plain Markdown and reads fine 
 **Claude Code** (plugin):
 
 ```text
-/plugin marketplace add AgriciDaniel/prompting-master-brain
+/plugin marketplace add juliencouturier3-maker/prompting-master-brain
 /plugin install prompting-master-brain@prompting-master-brain
 ```
 
 **Claude Code, Codex, Gemini CLI and others** (installer):
 
 ```bash
-git clone https://github.com/AgriciDaniel/prompting-master-brain.git
+git clone https://github.com/juliencouturier3-maker/prompting-master-brain.git
 cd prompting-master-brain
 ./install.sh --target claude    # or: codex, gemini, all
 ```
